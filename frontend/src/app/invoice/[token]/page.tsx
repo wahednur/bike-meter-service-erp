@@ -166,19 +166,19 @@ export default function PublicInvoicePage() {
 
       {invoice.payments.length > 0 && (
         <Section title="Payments">
-          <div className="rounded-lg border">
-            <Table>
-              <TableHeader>
-                <TableRow>
-                  <TableHead>Date</TableHead>
-                  <TableHead>Method</TableHead>
-                  <TableHead className="text-right">Amount</TableHead>
+          <div className="rounded-lg border max-w-2xl">
+            <Table className="w-full flex-col">
+              <TableHeader className="w-full">
+                <TableRow className="w-full flex justify-between items-center">
+                  <TableHead className="w-2/12">Date</TableHead>
+                  <TableHead className="flex-1">Method</TableHead>
+                  <TableHead className="text-right w-2/12">Amount</TableHead>
                 </TableRow>
               </TableHeader>
               <TableBody>
                 {invoice.payments.map((payment) => (
-                  <TableRow key={payment.id}>
-                    <TableCell className="text-muted-foreground">
+                  <TableRow key={payment.id} className="flex justify-between items-center">
+                    <TableCell className="text-muted-foreground w-2/12">
                       {new Date(payment.payment_date).toLocaleDateString()}
                     </TableCell>
                     <TableCell className="text-muted-foreground">{payment.payment_method} - <p>Note: {payment.note}</p> </TableCell>
