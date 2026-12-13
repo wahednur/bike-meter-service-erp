@@ -167,8 +167,8 @@ export default function PublicInvoicePage() {
       {invoice.payments.length > 0 && (
         <Section title="Payments">
           <div className="rounded-lg border max-w-2xl">
-            <Table className="w-full flex-col">
-              <TableHeader className="w-full">
+            <Table className="w-full flex flex-col">
+              <TableHeader className="w-full flex flex-col">
                 <TableRow className="w-full flex justify-between items-center">
                   <TableHead className="w-2/12">Date</TableHead>
                   <TableHead className="flex-1">Method</TableHead>
@@ -181,8 +181,8 @@ export default function PublicInvoicePage() {
                     <TableCell className="text-muted-foreground w-2/12">
                       {new Date(payment.payment_date).toLocaleDateString()}
                     </TableCell>
-                    <TableCell className="text-muted-foreground">{payment.payment_method} - <p>Note: {payment.note}</p> </TableCell>
-                    <TableCell className="text-right">৳{payment.amount}</TableCell>
+                    <TableCell className="text-muted-foreground flex-1">{payment.payment_method} - <p>Note: {payment.note}</p> </TableCell>
+                    <TableCell className="text-right w-2/12">৳{payment.amount}</TableCell>
                   </TableRow>
                 ))}
               </TableBody>
