@@ -177,7 +177,7 @@ export default function PublicInvoicePage() {
               </TableHeader>
               <TableBody>
                 {invoice.payments.map((payment) => (
-                  <TableRow key={payment.id} className="flex justify-between items-center">
+                  <TableRow key={payment.id} className="flex justify-between items-center max-w-2xl">
                     <TableCell className="text-muted-foreground w-2/12">
                       {new Date(payment.payment_date).toLocaleDateString()}
                     </TableCell>
