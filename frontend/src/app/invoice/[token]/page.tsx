@@ -93,9 +93,9 @@ export default function PublicInvoicePage() {
             <Table className="max-full flex flex-col">
               <TableHeader className="w-full">
                 <TableRow className="w-full flex justify-between">
-                  <TableHead className="w-3/12" >Service</TableHead>
-                  <TableHead className="flex-1">Meter</TableHead>
-                  <TableHead className="w-2/12 text-right">Price</TableHead>
+                  <TableHead className="w-3/12 py-2.5" >Service</TableHead>
+                  <TableHead className="flex-1 py-2.5">Meter</TableHead>
+                  <TableHead className="w-2/12 text-right py-2.5">Price</TableHead>
                 </TableRow>
               </TableHeader>
               <TableBody className="flex flex-col w-full">
@@ -169,10 +169,10 @@ export default function PublicInvoicePage() {
           <div className="rounded-lg border max-w-2xl">
             <Table className="w-full flex flex-col">
               <TableHeader className="w-full flex flex-col">
-                <TableRow className="w-full flex justify-between items-center">
-                  <TableHead className="w-2/12">Date</TableHead>
-                  <TableHead className="flex-1">Method</TableHead>
-                  <TableHead className="text-right w-2/12">Amount</TableHead>
+                <TableRow className="w-full flex justify-between items-cente">
+                  <TableHead className="w-2/12 py-2.5">Date</TableHead>
+                  <TableHead className="flex-1 py-2.5">Method</TableHead>
+                  <TableHead className="text-right w-2/12 py-2.5">Amount</TableHead>
                 </TableRow>
               </TableHeader>
               <TableBody>
