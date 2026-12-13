@@ -181,7 +181,7 @@ export default function PublicInvoicePage() {
                     <TableCell className="text-muted-foreground w-2/12">
                       {new Date(payment.payment_date).toLocaleDateString()}
                     </TableCell>
-                    <TableCell className="text-muted-foreground flex-1">{payment.payment_method} - <p>Note: {payment.note}</p> </TableCell>
+                    <TableCell className="text-muted-foreground flex-1 whitespace-normal break-words">{payment.payment_method} - <p>Note: {payment.note}</p> </TableCell>
                     <TableCell className="text-right w-2/12">৳{payment.amount}</TableCell>
                   </TableRow>
                 ))}
